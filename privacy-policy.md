@@ -4,7 +4,7 @@ Last updated: 1 January 2027
 
 ## In short
 
-Your bookings, services and clients stay on your iPhone. We don’t receive them unless you send them to us yourself. After you tap I Agree, the app sends usage and crash data and uses a service that handles purchases of Pro. The app has no accounts or ads. We don’t sell your data or track you across other companies’ apps and websites.
+Everything you enter stays on your iPhone: visits, invoices, services, clients, their allergies and photos. The app sends us nothing, so we can’t see any of it. It has no accounts, ads, analytics or tracking. Information leaves your iPhone only when you share it yourself or when Apple backs up your iPhone.
 
 ## Who we are
 
@@ -12,111 +12,77 @@ Ukraine, 03124
 
 egor.pitzyk@gmail.com
 
-We are the developer shown on the App Store page of BeautyToBudget, and we are responsible for the data this policy says we receive (the “data controller”). Write to us with any question or request.
+We are the developer shown on the App Store page of BeautyToBudget. We are responsible for the data this policy says we receive (the “data controller”), which is only the messages you send us. Write to us with any question or request.
 
 ## What the app stores
 
-What you type in: your business name, address, phone, email, link and payment details, services, products and prices, bookings, and your clients’ names, contacts, addresses, notes and payments. It never asks for card numbers.
+About your business: its name, address, phone or email, link, how clients can pay you, tax number and booking policy, your services, products, prices and costs, days off and monthly goal.
+
+About your clients: names, phone numbers or emails, allergies, your notes, visits, invoices, and records of payments and tips.
+
+Photos you add: pictures of your work and your photo or logo.
+
+The app also remembers your settings, such as the theme, what you do and the date of your last copy. It never asks for card numbers and doesn’t move money.
+
+## Allergies
+
+You can write down a client’s allergies, so that you see them before a visit. This is health information, and in many countries, including the EU and the UK, the law protects it more strictly.
+
+Allergies stay on your iPhone with the rest of your data. The app never puts them on invoices, receipts or messages to clients. They are included in a copy of your data that you save.
+
+Write down only what you need for a safe visit, and only if the client agrees. The law where you work may require their explicit consent.
+
+## Photos
+
+The app sees only the photos you pick, not the rest of your library. It keeps its own smaller version without the place and time the photo was taken. The original in your library doesn’t change.
+
+Your photo or logo appears on the invoices you share. Photos of your work don’t, and no photos are included in a copy of your data. If a person can be recognized in a photo, ask them first.
 
 ## Where it is stored
 
-In a file on your iPhone. iOS encrypts it when your iPhone has a passcode. When you restore a copy with Replace All, the app first saves a safety copy of your earlier data in its folder in the Files app. If you back up your iPhone to iCloud or a computer, Apple’s backup may include these files. Apple’s own terms cover that backup.
+In files on your iPhone that other apps can’t open. iOS encrypts them when your iPhone has a passcode. If you back up your iPhone to iCloud or a computer, Apple’s backup may include these files. Apple’s own terms cover that backup.
 
-## Usage and crash data
+## What we receive
 
-Usage data: which features you use and when, how a step went (for example, that a quote fit the budget), your plan, the app and iOS version, the iPhone model, its language and region.
-
-Crash data: crashes, freezes and technical errors with their place in the app’s code, when the app was opened and for how long, the app and iOS version, the iPhone model, its language, region and time zone, and its technical state, such as free memory and screen size.
-
-Speed and steps: how fast the app starts, opens its screens and answers taps, and what came before an error: which screens were opened, which kinds of buttons were tapped, and the steps from the usage data. The titles of screens and buttons are left out.
-
-Place: the country and city your IP address points to, saved with crash data and speed.
-
-Identifiers: a random number for this installation, different in each service. Crash reports also carry a code made from the identifier that Apple gives our apps on this iPhone.
-
-This data never includes names, contacts, amounts, services, notes or files.
-
-## Purchases of Pro
-
-Apple takes the payment. We never see your card number.
-
-A service called Adapty tells the app whether you have Pro. The app contacts it after you tap I Agree, even if you don’t buy anything. It receives your purchases of Pro and what happens to them, such as renewals and refunds; when the app and the Pro screen are opened; the app and iOS version, the iPhone model, its language, time zone and App Store country; the country your IP address points to; a random number for this installation and the identifier that Apple gives our apps on this iPhone; and a token from Apple that can show whether the app was installed from an Apple ad.
-
-## Why we use this data
-
-Usage and crash data: to find and fix problems and to improve the app. We rely on your consent.
-
-Purchases: to sell Pro, turn it on and restore it. We need this for our contract with you.
-
-Purchase data is also used to see how the Pro screen works and how people find the app. That is our legitimate interest in keeping the app going.
-
-Messages you send us: to answer you. That is our legitimate interest too.
-
-We also use data when a law requires it, for example for taxes. We don’t use it for automated decisions about you.
-
-## Who receives it
-
-PostHog (PostHog Inc.) receives usage data: posthog.com/privacy
-
-Sentry (Functional Software, Inc.) receives crash data, speed and steps: sentry.io/privacy
-
-Adapty (Adapty Tech Inc.) receives purchase data: adapty.io/end-users-privacy
-
-They work for us under data protection agreements and must protect your data at least as well as this policy says. Like any online service, they see your IP address while the app is connected. We have set them not to save the address with this data. Adapty keeps only the country it points to, and Sentry the country and city.
-
-Our email provider stores the messages you send us. We give data to nobody else, unless a law requires it.
+Nothing from the app. If you write to us, we receive your message, your address and anything you attach. We use it only to answer you, which is our legitimate interest, or when a law requires it. We keep it as long as we need it to answer you. Our email provider stores it for us. We give it to nobody else, unless a law requires it. We don’t use it for automated decisions about you.
 
 ## What Apple tells us
 
-Apple runs the App Store under its own privacy policy. It gives us sales and download totals and, if you allow sharing with app developers in iPhone Settings, its own usage and crash reports. They don’t say who you are.
+Apple runs the App Store under its own privacy policy. It gives us download totals and, if you allow sharing with app developers in iPhone Settings, its own usage and crash reports. They don’t say who you are.
 
-## Where it is kept
+## This page
 
-PostHog, Sentry and Adapty store this data in the EU. They are US companies, so they or their suppliers may also handle it in the US and other countries, and we may open it from the country we work in. PostHog and Sentry have joined the EU–US Data Privacy Framework and its UK Extension. Adapty uses the EU’s standard contractual clauses and the UK addendum to them. Write to us if you want a copy of these safeguards.
-
-## How long it is kept
-
-Usage data: 1 year. It can take about two more months until it is removed.
-
-Crash reports, speed and steps: up to 90 days.
-
-Records of when the app was opened: up to 90 days.
-
-Purchase data: while we offer the app and use Adapty. If you ask us to delete it, Adapty erases your profile. It keeps the records of purchases and app openings, but no longer links them to that profile.
-
-Messages: as long as we need them to answer you.
-
-Backups at these services can keep deleted data for a while longer.
-
-## Stopping it
-
-The app sends usage and crash data after you tap I Agree and has no switch for it. To withdraw your consent and stop it, delete the app. Save a copy of your data in Profile first if you want to keep it. This doesn’t change what was sent before: it is removed after the times listed under “How long it is kept”.
-
-Deleting the app also stops the purchase checks. While you use the app they keep working, because without them Pro can’t turn on.
-
-## Your right to object
-
-You can object at any time to the uses we base on our legitimate interest. To stop usage and crash data, delete the app. For everything else, write to us. We will stop using your messages, unless the law allows us to continue. For purchase data, delete the app first, because it sends this data whenever you use it. Then we can delete your profile at Adapty if your App Store receipt helps us find it. If you never bought Pro, we can’t tell which purchase data is yours, but deleting the app stops the sending. If you have a subscription, Apple keeps telling Adapty about its renewals until it ends.
-
-## Your rights
-
-You can withdraw your consent at any time by deleting the app. Wherever you live, you can ask us for a copy of the data we have about you, or ask us to correct it, delete it, limit its use or pass it on to you in a common file format. Write to us. It’s free, we answer within one month, and we won’t treat you differently for asking. If you think we handle your data wrongly, you can complain to us: we will confirm within 30 days that we got your complaint, and then tell you the outcome. You can also complain to the data protection authority where you live. In the EU, find yours at edpb.europa.eu. In the UK, it’s the ICO at ico.org.uk. Usage, crash and purchase data has no name on it. If you bought Pro, your App Store receipt can help us find your purchase data. We usually can’t tell which usage and crash data is yours, so we may not be able to show, correct or delete it when you ask.
+Privacy Policy in Profile opens this web page. It is hosted by GitHub, which sees your IP address when the page opens, like any website, and handles it under its own privacy statement. The page has no analytics, and nothing from the app is sent with it.
 
 ## When you share something yourself
 
-This happens when you share a quote, a change to a booking, an invoice, your free dates or a copy of your data, or when you open a client’s number, email or address in another app. That app’s privacy policy then applies. A copy of your data isn’t encrypted: anyone who gets the file can read it, so keep it somewhere safe.
+This happens when you share an invoice, a receipt, your free dates or a copy of your data, or when you open a client’s number or email in another app. That app’s privacy policy then applies.
+
+A copy of your data isn’t encrypted. It includes your clients’ names, contacts, allergies and notes, and anyone who gets the file can read it, so keep it somewhere safe.
 
 ## Your clients’ information
 
-You decide which client details to keep, and you are responsible for them. Keep only what a booking needs, and follow the privacy laws where you work. If a client asks, you can correct or delete their booking in the app.
+You decide which client details to keep, and you are responsible for them. Keep only what your work needs, and follow the privacy laws where you work. If a client asks what you have about them, you can show, correct or delete it in the app.
 
 ## Deleting your information
 
-Delete single bookings and services at any time, or use Erase all data in Profile. It also deletes the safety copy that Replace All made. Quotes, invoices and copies you shared may stay in the app’s temporary files until iOS clears them. Deleting the app removes everything it stored on the iPhone. Copies you saved or sent, and iPhone backups, stay until you delete them.
+Delete single clients, invoices, services and photos at any time. Deleting a client removes their allergies and notes. Their invoices stay, with the name and contact on them, until you delete those too.
+
+Erase all data in Profile deletes everything you entered, with the photos. Settings, such as the theme, stay until you delete the app. Restoring a copy replaces everything that was in the app before. Invoices and copies you shared may stay in the app’s temporary files until iOS clears them.
+
+Deleting the app removes everything it stored on the iPhone. Copies you saved or sent, and iPhone backups, stay until you delete them.
+
+## Your rights
+
+What you enter in the app is only on your iPhone, so you can see, correct, export and delete it yourself. We don’t have it and can’t do it for you.
+
+For messages you sent us, you can ask for a copy, or ask us to correct or delete them, limit their use or stop using them. Write to us. It’s free, we answer within one month, and we won’t treat you differently for asking. If you think we handle your data wrongly, you can complain to us: we will confirm within 30 days that we got your complaint, and then tell you the outcome.
+
+You can also complain to the data protection authority where you live. In the EU, find yours at edpb.europa.eu. In the UK, it’s the ICO at ico.org.uk.
 
 ## Security
 
-Data travels to these services over encrypted connections, and only people who need it to work on the app can open it. No system is perfectly safe. If something happens to your data, we will tell you and the authorities when the law requires it.
+Your data is protected by your iPhone: use a passcode, and keep iOS up to date. No system is perfectly safe. If something happens to messages you sent us, we will tell you and the authorities when the law requires it.
 
 ## California and Do Not Track
 
@@ -124,8 +90,8 @@ We don’t sell personal information or share it for advertising. Nobody collect
 
 ## Children
 
-The app is a work tool for beauty professionals. It isn’t meant for children, and we don’t knowingly collect data from anyone under 16. If you think a child has sent us data, write to us and we will delete it.
+The app is a work tool for beauty professionals. It isn’t meant for children, and we don’t knowingly collect data from anyone under 16. If you think a child has sent us a message, write to us and we will delete it.
 
 ## Changes
 
-If the app starts to handle information differently, we will update this page and its date before the change takes effect. If a change needs your consent, the app will ask for it first.
+If the app starts to handle information differently, for example if it gets a subscription or analytics, we will update this page and its date before the change takes effect. If a change needs your consent, the app will ask for it first.
