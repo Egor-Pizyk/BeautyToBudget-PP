@@ -36,11 +36,11 @@ Write down only what you need for a safe visit, and only if the client agrees. T
 
 The app sees only the photos you pick, not the rest of your library. It keeps its own smaller version without the place and time the photo was taken. The original in your library doesn’t change.
 
-Your photo or logo appears on the invoices you share. Photos of your work don’t, and no photos are included in a copy of your data. If a person can be recognized in a photo, ask them first.
+Your photo or logo appears on the invoices you share. Photos of your work don’t. A copy of your data that you save includes all of them. If a person can be recognized in a photo, ask them first.
 
 ## Where it is stored
 
-In files on your iPhone that other apps can’t open. iOS encrypts them when your iPhone has a passcode. If you back up your iPhone to iCloud or a computer, Apple’s backup may include these files. Apple’s own terms cover that backup.
+In files on your iPhone that other apps can’t open. There is one exception: when you restore a copy with Replace All, the app first saves a safety copy of what you had. You can see it in the Files app, in the BeautyToBudget folder, and delete it there. Only the latest one is kept. iOS encrypts all these files when your iPhone has a passcode. If you back up your iPhone to iCloud or a computer, Apple’s backup may include these files. Apple’s own terms cover that backup.
 
 ## Usage and crash data
 
@@ -130,7 +130,7 @@ Privacy Policy in Profile and on the screen with I Agree opens this web page. It
 
 This happens when you share an invoice, a receipt, your free dates or a copy of your data, or when you open a client’s number or email in another app. That app’s privacy policy then applies.
 
-A copy of your data isn’t encrypted. It includes your clients’ names, contacts, allergies and notes, and anyone who gets the file can read it, so keep it somewhere safe.
+A copy of your data isn’t encrypted. It includes your clients’ names, contacts, allergies and notes and your photos, and anyone who gets the file can read it, so keep it somewhere safe.
 
 ## Your clients’ information
 
@@ -140,7 +140,7 @@ You decide which client details to keep, and you are responsible for them. Keep 
 
 Delete single clients, invoices, services and photos at any time. Deleting a client removes their allergies and notes. Their invoices stay, with the name and contact on them, until you delete those too.
 
-Erase all data in Profile deletes everything you entered, with the photos. Settings, such as the theme and your I Agree, stay until you delete the app. Restoring a copy replaces everything that was in the app before. Invoices and copies you shared may stay in the app’s temporary files until iOS clears them.
+Erase all data in Profile deletes everything you entered, with the photos and the safety copy. Settings, such as the theme and your I Agree, stay until you delete the app. Restoring a copy adds what is new. Replace All replaces everything that was in the app before. Invoices and copies you shared may stay in the app’s temporary files until iOS clears them.
 
 Deleting the app removes everything it stored on the iPhone. Copies you saved or sent, and iPhone backups, stay until you delete them.
 
